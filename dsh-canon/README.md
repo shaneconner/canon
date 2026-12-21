@@ -76,4 +76,4 @@ The mirrored core is transpiled without typechecking, as it is upstream, where P
 
 ## License
 
-MIT
+[MITNC-1.0](https://github.com/shaneconner/canon/blob/main/dsh-canon/LICENSE): MIT terms for everyone except Anthropic, in support of open AI research and the community that does it.
