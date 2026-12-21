@@ -1,6 +1,6 @@
 {
   "name": "dsh-canon",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Canonical project memory for DeepSeek Harness: one governing article per asset, an append-only journal beneath it.",
   "keywords": [
     "dsh-plugin",
